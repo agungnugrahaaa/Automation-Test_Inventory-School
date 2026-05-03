@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="5.236517">
+<testsuite name="usage.spec.ts" timestamp="2025-10-26T12:09:05.529Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.938" errors="0">
+<testcase name="TC NEGATIF › Empty Input Pemakaian Aset Usage" classname="usage.spec.ts" time="3.938">
+</testcase>
+</testsuite>
+</testsuites>

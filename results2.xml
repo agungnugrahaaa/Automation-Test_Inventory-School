@@ -1,0 +1,14 @@
+<testsuites id="" name="" tests="5" failures="0" skipped="0" errors="0" time="42.5558620000002">
+<testsuite name="exercise.spec.ts" timestamp="2026-02-01T01:11:33.583Z" hostname="chromium" tests="5" failures="0" skipped="0" time="40.963" errors="0">
+<testcase name="TESTCASE › Verify Test Cases Page" classname="exercise.spec.ts" time="7.339">
+</testcase>
+<testcase name="TESTCASE › Verify All Products and product detail page" classname="exercise.spec.ts" time="7.103">
+</testcase>
+<testcase name="TESTCASE › Search Product" classname="exercise.spec.ts" time="9.566">
+</testcase>
+<testcase name="TESTCASE › Add Products in Cart" classname="exercise.spec.ts" time="9.606">
+</testcase>
+<testcase name="TESTCASE › Verify Product quantity in Cart" classname="exercise.spec.ts" time="7.349">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,249 @@
+<testsuites id="" name="" tests="53" failures="5" skipped="0" errors="0" time="183.7216170000001">
+<testsuite name="jenis.spec.ts" timestamp="2025-10-26T11:47:39.472Z" hostname="chromium" tests="8" failures="0" skipped="0" time="23.354" errors="0">
+<testcase name="TC POSITIF › Add One Jenis" classname="jenis.spec.ts" time="6.312">
+</testcase>
+<testcase name="TC POSITIF › Add One and Soft Delete" classname="jenis.spec.ts" time="7.607">
+</testcase>
+<testcase name="TC POSITIF › Edit Jenis" classname="jenis.spec.ts" time="2.971">
+</testcase>
+<testcase name="TC POSITIF › Delete Jenis Data" classname="jenis.spec.ts" time="1.019">
+</testcase>
+<testcase name="TC NEGATIF › Empty Jenis" classname="jenis.spec.ts" time="1.357">
+</testcase>
+<testcase name="TC NEGATIF › Input With Angka" classname="jenis.spec.ts" time="1.365">
+</testcase>
+<testcase name="TC NEGATIF › Input With Unik Karakter" classname="jenis.spec.ts" time="1.337">
+</testcase>
+<testcase name="TC NEGATIF › Input More Than Length" classname="jenis.spec.ts" time="1.386">
+</testcase>
+</testsuite>
+<testsuite name="kategori.spec.ts" timestamp="2025-10-26T11:47:39.472Z" hostname="chromium" tests="8" failures="0" skipped="0" time="20.082" errors="0">
+<testcase name="TC POSITIF › Add Valid Category" classname="kategori.spec.ts" time="4.148">
+</testcase>
+<testcase name="TC POSITIF › Add Valid and Soft Delete Category" classname="kategori.spec.ts" time="6.219">
+</testcase>
+<testcase name="TC POSITIF › Edit Valid Category" classname="kategori.spec.ts" time="3.021">
+</testcase>
+<testcase name="TC POSITIF › Delete Category Data" classname="kategori.spec.ts" time="1.086">
+</testcase>
+<testcase name="TC NEGATIF › Empty Category" classname="kategori.spec.ts" time="1.435">
+</testcase>
+<testcase name="TC NEGATIF › Input With Angka" classname="kategori.spec.ts" time="1.314">
+</testcase>
+<testcase name="TC NEGATIF › Input With Unik Karakter" classname="kategori.spec.ts" time="1.486">
+</testcase>
+<testcase name="TC NEGATIF › Input More Than Length" classname="kategori.spec.ts" time="1.373">
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2025-10-26T11:47:39.472Z" hostname="chromium" tests="7" failures="0" skipped="0" time="3.683" errors="0">
+<testcase name="TC POSITIF › Login Valid Credential" classname="login.spec.ts" time="0.941">
+</testcase>
+<testcase name="TC NEGATIF › Login Invalid NIP Credential" classname="login.spec.ts" time="0.509">
+</testcase>
+<testcase name="TC NEGATIF › Login Invalid Password Credential" classname="login.spec.ts" time="0.512">
+</testcase>
+<testcase name="TC NEGATIF › Login Empty NIP Credential" classname="login.spec.ts" time="0.485">
+</testcase>
+<testcase name="TC NEGATIF › Login Empty Password Credential" classname="login.spec.ts" time="0.4">
+</testcase>
+<testcase name="TC NEGATIF › Login Empty Credential" classname="login.spec.ts" time="0.408">
+</testcase>
+<testcase name="TC NEGATIF › Login NIP Credential &gt; 12 Char" classname="login.spec.ts" time="0.428">
+</testcase>
+</testsuite>
+<testsuite name="purchase.spec.ts" timestamp="2025-10-26T11:47:39.472Z" hostname="chromium" tests="12" failures="0" skipped="0" time="31.823" errors="0">
+<testcase name="TC POSITIF › Valid Add Purchase" classname="purchase.spec.ts" time="2.95">
+</testcase>
+<testcase name="TC POSITIF › Valid Edit Jumlah Purchase" classname="purchase.spec.ts" time="3.005">
+</testcase>
+<testcase name="TC POSITIF › Valid Edit Kondisi Purchase" classname="purchase.spec.ts" time="3.101">
+</testcase>
+<testcase name="TC POSITIF › Delete Permanent Purchase" classname="purchase.spec.ts" time="1.246">
+</testcase>
+<testcase name="TC POSITIF › Valid Add &amp; Soft Delete" classname="purchase.spec.ts" time="6.652">
+</testcase>
+<testcase name="TC POSITIF › Search Tanggal Beli" classname="purchase.spec.ts" time="1.083">
+</testcase>
+<testcase name="TC NEGATIF › Empty Field Purchase" classname="purchase.spec.ts" time="1.017">
+</testcase>
+<testcase name="TC NEGATIF › Empty Jenis Aset" classname="purchase.spec.ts" time="2.685">
+</testcase>
+<testcase name="TC NEGATIF › Empty Kategori Aset" classname="purchase.spec.ts" time="2.517">
+</testcase>
+<testcase name="TC NEGATIF › Empty Jumalh Aset" classname="purchase.spec.ts" time="2.501">
+</testcase>
+<testcase name="TC NEGATIF › Empty Tanggal Beli Aset" classname="purchase.spec.ts" time="2.516">
+</testcase>
+<testcase name="TC NEGATIF › Empty Kondisi Aset" classname="purchase.spec.ts" time="2.55">
+</testcase>
+</testsuite>
+<testsuite name="stok.spec.ts" timestamp="2025-10-26T11:47:39.472Z" hostname="chromium" tests="9" failures="1" skipped="0" time="81.087" errors="0">
+<testcase name="TC POSITIF › 1. Add Stok Valid Input" classname="stok.spec.ts" time="60.03">
+<failure message="stok.spec.ts:35:7 1. Add Stok Valid Input" type="FAILURE">
+<![CDATA[  [chromium] › stok.spec.ts:35:7 › TC POSITIF › 1. Add Stok Valid Input ────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Tearing down "page" exceeded the test timeout of 30000ms.
+
+    Error: locator.click: locator.click: Target page, context or browser has been closed
+
+       at ..\resources\helper\auth-each.spec.ts:32
+
+      30 |     // LOGOUT
+      31 |     await expect(btnLogout).toBeVisible();
+    > 32 |     await btnLogout.click();
+         |                     ^
+      33 |
+      34 |     await expect(txtLogin).toBeVisible();
+      35 |   },
+        at Object.page (D:\Programmer\automation\playwright-invent\resources\helper\auth-each.spec.ts:32:21)
+
+    Error: locator.click: locator.click: Target page, context or browser has been closed
+
+       at ..\resources\helper\auth-each.spec.ts:32
+
+      30 |     // LOGOUT
+      31 |     await expect(btnLogout).toBeVisible();
+    > 32 |     await btnLogout.click();
+         |                     ^
+      33 |
+      34 |     await expect(txtLogin).toBeVisible();
+      35 |   },
+        at Object.page (D:\Programmer\automation\playwright-invent\resources\helper\auth-each.spec.ts:32:21)
+
+    Error Context: ..\test-results\stok-TC-POSITIF-1-Add-Stok-Valid-Input-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\stok-TC-POSITIF-1-Add-Stok-Valid-Input-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC POSITIF › 2. Add Stok and Soft Delete" classname="stok.spec.ts" time="6.273">
+</testcase>
+<testcase name="TC POSITIF › 3. Edit ID Aset Stok Valid Input" classname="stok.spec.ts" time="3.032">
+</testcase>
+<testcase name="TC POSITIF › 4. Edit Kondisi Aset Stok Valid Input" classname="stok.spec.ts" time="3.087">
+</testcase>
+<testcase name="TC POSITIF › 5. Delete Hard Stok Input" classname="stok.spec.ts" time="2.197">
+</testcase>
+<testcase name="TC NEGATIF › 6. Empty Data Input" classname="stok.spec.ts" time="1.63">
+</testcase>
+<testcase name="TC NEGATIF › 7. Invalid Length Aset id" classname="stok.spec.ts" time="1.785">
+</testcase>
+<testcase name="TC NEGATIF › 8. Invalid Karakter Input Aset id" classname="stok.spec.ts" time="1.503">
+</testcase>
+<testcase name="TC NEGATIF › 9. Invalid Duplikat (-) Input Aset id" classname="stok.spec.ts" time="1.55">
+</testcase>
+</testsuite>
+<testsuite name="usage.spec.ts" timestamp="2025-10-26T11:47:39.472Z" hostname="chromium" tests="9" failures="4" skipped="0" time="17.841" errors="0">
+<testcase name="TC POSITIF › Add Valid Input Aset Usage" classname="usage.spec.ts" time="2.971">
+</testcase>
+<testcase name="TC POSITIF › Valid Edit Kondisi Aset Usage" classname="usage.spec.ts" time="3.208">
+</testcase>
+<testcase name="TC POSITIF › Valid Edit Pemakaian Aset" classname="usage.spec.ts" time="3.288">
+</testcase>
+<testcase name="TC POSITIF › Delete Hard Data" classname="usage.spec.ts" time="1.092">
+</testcase>
+<testcase name="TC NEGATIF › Invalid Input Pemakaian Aset Usage" classname="usage.spec.ts" time="0.899">
+<failure message="usage.spec.ts:132:7 Invalid Input Pemakaian Aset Usage" type="FAILURE">
+<![CDATA[  [chromium] › usage.spec.ts:132:7 › TC NEGATIF › Invalid Input Pemakaian Aset Usage ───────────────
+
+    TypeError: Cannot read properties of undefined (reading 'aset_id')
+
+      135 |
+      136 |     const data: DataUsage = {
+    > 137 |       id_aset: usageInput.aset_id,
+          |                           ^
+      138 |       jenis_aset: usageInput.jenis_id.toString(),
+      139 |       kategori_aset: usageInput.kategori_id.toString(),
+      140 |       tanggal_pembelian_aset: usageInput.tgl_pembelian,
+        at D:\Programmer\automation\playwright-invent\tests\usage.spec.ts:137:27
+
+    Error Context: ..\test-results\usage-TC-NEGATIF-Invalid-Input-Pemakaian-Aset-Usage-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\usage-TC-NEGATIF-Invalid-Input-Pemakaian-Aset-Usage-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC NEGATIF › Empty Input ID Aset Usage" classname="usage.spec.ts" time="3.064">
+</testcase>
+<testcase name="TC NEGATIF › Empty Input Pemakaian Aset Usage" classname="usage.spec.ts" time="1.149">
+<failure message="usage.spec.ts:173:7 Empty Input Pemakaian Aset Usage" type="FAILURE">
+<![CDATA[  [chromium] › usage.spec.ts:173:7 › TC NEGATIF › Empty Input Pemakaian Aset Usage ─────────────────
+
+    TypeError: Cannot read properties of undefined (reading 'aset_id')
+
+      176 |
+      177 |     const data: DataUsage = {
+    > 178 |       id_aset: usageInput.aset_id,
+          |                           ^
+      179 |       jenis_aset: usageInput.jenis_id.toString(),
+      180 |       kategori_aset: usageInput.kategori_id.toString(),
+      181 |       tanggal_pembelian_aset: usageInput.tgl_pembelian,
+        at D:\Programmer\automation\playwright-invent\tests\usage.spec.ts:178:27
+
+    Error Context: ..\test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC NEGATIF › Invalid Edit Pemakaian Aset Usage" classname="usage.spec.ts" time="0.954">
+<failure message="usage.spec.ts:194:7 Invalid Edit Pemakaian Aset Usage" type="FAILURE">
+<![CDATA[  [chromium] › usage.spec.ts:194:7 › TC NEGATIF › Invalid Edit Pemakaian Aset Usage ────────────────
+
+    TypeError: Cannot read properties of undefined (reading 'aset_id')
+
+      197 |
+      198 |     const data: DataUsage = {
+    > 199 |       id_aset: dataUsage.aset_id,
+          |                          ^
+      200 |       jenis_aset: dataUsage.jenis_id.toString(),
+      201 |       kategori_aset: dataUsage.kategori_id.toString(),
+      202 |       tanggal_pembelian_aset: dataUsage.tgl_pembelian,
+        at D:\Programmer\automation\playwright-invent\tests\usage.spec.ts:199:26
+
+    Error Context: ..\test-results\usage-TC-NEGATIF-Invalid-Edit-Pemakaian-Aset-Usage-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\usage-TC-NEGATIF-Invalid-Edit-Pemakaian-Aset-Usage-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC NEGATIF › Empty Edit Pemakaian Aset Usage" classname="usage.spec.ts" time="1.216">
+<failure message="usage.spec.ts:215:7 Empty Edit Pemakaian Aset Usage" type="FAILURE">
+<![CDATA[  [chromium] › usage.spec.ts:215:7 › TC NEGATIF › Empty Edit Pemakaian Aset Usage ──────────────────
+
+    TypeError: Cannot read properties of undefined (reading 'aset_id')
+
+      218 |
+      219 |     const data: DataUsage = {
+    > 220 |       id_aset: dataUsage.aset_id,
+          |                          ^
+      221 |       jenis_aset: dataUsage.jenis_id.toString(),
+      222 |       kategori_aset: dataUsage.kategori_id.toString(),
+      223 |       tanggal_pembelian_aset: dataUsage.tgl_pembelian,
+        at D:\Programmer\automation\playwright-invent\tests\usage.spec.ts:220:26
+
+    Error Context: ..\test-results\usage-TC-NEGATIF-Empty-Edit-Pemakaian-Aset-Usage-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\usage-TC-NEGATIF-Empty-Edit-Pemakaian-Aset-Usage-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

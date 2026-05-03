@@ -1,0 +1,244 @@
+<testsuites id="" name="" tests="5" failures="1" skipped="0" errors="0" time="129.47702800000002">
+<testsuite name="stok.spec.ts" timestamp="2025-10-26T12:06:06.282Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.901" errors="0">
+<testcase name="TC POSITIF › 1. Add Stok Valid Input" classname="stok.spec.ts" time="4.901">
+</testcase>
+</testsuite>
+<testsuite name="usage.spec.ts" timestamp="2025-10-26T12:06:06.282Z" hostname="chromium" tests="4" failures="1" skipped="0" time="119.365" errors="0">
+<testcase name="TC NEGATIF › Invalid Input Pemakaian Aset Usage" classname="usage.spec.ts" time="3.636">
+</testcase>
+<testcase name="TC NEGATIF › Empty Input Pemakaian Aset Usage" classname="usage.spec.ts" time="110.072">
+<failure message="usage.spec.ts:173:7 Empty Input Pemakaian Aset Usage" type="FAILURE">
+<![CDATA[  [chromium] › usage.spec.ts:173:7 › TC NEGATIF › Empty Input Pemakaian Aset Usage ─────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByRole('row', { name: 'KSM-546' })
+    Expected: visible
+    Received: <element(s) not found>
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('row', { name: 'KSM-546' })
+
+
+       at ..\pages\usage.ts:70
+
+      68 |       const existDataRow = page.getByRole("row", { name: data.id_aset });
+      69 |
+    > 70 |       await expect(existDataRow).toBeVisible();
+         |                                  ^
+      71 |       await expect(
+      72 |         existDataRow.getByRole("cell", { name: data.pemakaian_aset })
+      73 |       ).toBeVisible();
+        at Usage.validasiInput (D:\Programmer\automation\playwright-invent\pages\usage.ts:70:34)
+        at D:\Programmer\automation\playwright-invent\tests\usage.spec.ts:191:17
+
+    Tearing down "page" exceeded the test timeout of 30000ms.
+
+    Error: locator.click: Test ended.
+    Call log:
+      - waiting for getByRole('button', { name: /Logout/ })
+        - locator resolved to <button class="btn btn-danger mx-2">Logout</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div role="dialog" tabindex="-1" class="modal fade show">…</div> from <div tabindex="-1">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div role="dialog" tabindex="-1" class="modal fade show">…</div> from <div tabindex="-1">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        57 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div role="dialog" tabindex="-1" class="modal fade show">…</div> from <div tabindex="-1">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at ..\resources\helper\auth-each.spec.ts:32
+
+      30 |     // LOGOUT
+      31 |     await expect(btnLogout).toBeVisible();
+    > 32 |     await btnLogout.click();
+         |                     ^
+      33 |
+      34 |     await expect(txtLogin).toBeVisible();
+      35 |   },
+        at Object.page (D:\Programmer\automation\playwright-invent\resources\helper\auth-each.spec.ts:32:21)
+
+    Error Context: ..\test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByRole('row', { name: 'KSM-546' })
+    Expected: visible
+    Received: <element(s) not found>
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('row', { name: 'KSM-546' })
+
+
+       at ..\pages\usage.ts:70
+
+      68 |       const existDataRow = page.getByRole("row", { name: data.id_aset });
+      69 |
+    > 70 |       await expect(existDataRow).toBeVisible();
+         |                                  ^
+      71 |       await expect(
+      72 |         existDataRow.getByRole("cell", { name: data.pemakaian_aset })
+      73 |       ).toBeVisible();
+        at Usage.validasiInput (D:\Programmer\automation\playwright-invent\pages\usage.ts:70:34)
+        at D:\Programmer\automation\playwright-invent\tests\usage.spec.ts:191:17
+
+    Tearing down "page" exceeded the test timeout of 30000ms.
+
+    Error: locator.click: Test ended.
+    Call log:
+      - waiting for getByRole('button', { name: /Logout/ })
+        - locator resolved to <button class="btn btn-danger mx-2">Logout</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div role="dialog" tabindex="-1" class="modal fade show">…</div> from <div tabindex="-1">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div role="dialog" tabindex="-1" class="modal fade show">…</div> from <div tabindex="-1">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        56 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div role="dialog" tabindex="-1" class="modal fade show">…</div> from <div tabindex="-1">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at ..\resources\helper\auth-each.spec.ts:32
+
+      30 |     // LOGOUT
+      31 |     await expect(btnLogout).toBeVisible();
+    > 32 |     await btnLogout.click();
+         |                     ^
+      33 |
+      34 |     await expect(txtLogin).toBeVisible();
+      35 |   },
+        at Object.page (D:\Programmer\automation\playwright-invent\resources\helper\auth-each.spec.ts:32:21)
+
+    Error Context: ..\test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium-retry1\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByRole('row', { name: 'KSM-546' })
+    Expected: visible
+    Received: <element(s) not found>
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('row', { name: 'KSM-546' })
+
+
+       at ..\pages\usage.ts:70
+
+      68 |       const existDataRow = page.getByRole("row", { name: data.id_aset });
+      69 |
+    > 70 |       await expect(existDataRow).toBeVisible();
+         |                                  ^
+      71 |       await expect(
+      72 |         existDataRow.getByRole("cell", { name: data.pemakaian_aset })
+      73 |       ).toBeVisible();
+        at Usage.validasiInput (D:\Programmer\automation\playwright-invent\pages\usage.ts:70:34)
+        at D:\Programmer\automation\playwright-invent\tests\usage.spec.ts:191:17
+
+    Tearing down "page" exceeded the test timeout of 30000ms.
+
+    Error: locator.click: Test ended.
+    Call log:
+      - waiting for getByRole('button', { name: /Logout/ })
+        - locator resolved to <button class="btn btn-danger mx-2">Logout</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div role="dialog" tabindex="-1" class="modal fade show">…</div> from <div tabindex="-1">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div role="dialog" tabindex="-1" class="modal fade show">…</div> from <div tabindex="-1">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        57 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div role="dialog" tabindex="-1" class="modal fade show">…</div> from <div tabindex="-1">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at ..\resources\helper\auth-each.spec.ts:32
+
+      30 |     // LOGOUT
+      31 |     await expect(btnLogout).toBeVisible();
+    > 32 |     await btnLogout.click();
+         |                     ^
+      33 |
+      34 |     await expect(txtLogin).toBeVisible();
+      35 |   },
+        at Object.page (D:\Programmer\automation\playwright-invent\resources\helper\auth-each.spec.ts:32:21)
+
+    Error Context: ..\test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium-retry2\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium-retry1\trace.zip]]
+
+[[ATTACHMENT|test-results\usage-TC-NEGATIF-Empty-Input-Pemakaian-Aset-Usage-chromium-retry2\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC NEGATIF › Invalid Edit Pemakaian Aset Usage" classname="usage.spec.ts" time="2.916">
+</testcase>
+<testcase name="TC NEGATIF › Empty Edit Pemakaian Aset Usage" classname="usage.spec.ts" time="2.741">
+</testcase>
+</testsuite>
+</testsuites>

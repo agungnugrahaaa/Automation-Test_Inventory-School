@@ -1,0 +1,26 @@
+{
+  "name": "playwright-invent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test-ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "fail": "npx playwright test --last-failed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.5.2",
+    "@types/pg": "^8.15.5",
+    "junit-merge": "^2.0.0",
+    "junit-report-merger": "^8.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "pg": "^8.16.3"
+  }
+}
